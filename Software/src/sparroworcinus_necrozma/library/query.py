@@ -13,6 +13,8 @@ import sparroworcinus_necrozma as necrozma
 from sparroworcinus_necrozma.library import hint
 from sparroworcinus_necrozma.library import status
 
+# isort: split
+
 
 def query_necrozma_name(target_name: str) -> str | hint.NecrozmaStatus:
     """Query the common NECROZMA target name provided some initial name.

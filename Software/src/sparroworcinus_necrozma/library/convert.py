@@ -10,6 +10,8 @@ import sparroworcinus_necrozma as necrozma
 from sparroworcinus_necrozma.library import hint
 from sparroworcinus_necrozma.library import status
 
+# isort: split
+
 
 def parse_unit(unit_input: str | hint.Unit | None) -> hint.Unit:
     """Parse a unit string to an Astropy Unit class.

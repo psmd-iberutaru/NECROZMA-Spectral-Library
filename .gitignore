@@ -1,4 +1,10 @@
 
+# The actual large spectra files really should not be involved in version 
+# control.
+Raw/
+Observations/
+Archive/
+
 # We don't need to track our testing and debugging files.
 Debug/
 

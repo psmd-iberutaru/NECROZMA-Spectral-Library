@@ -9,7 +9,8 @@ import datetime
 # isort: split
 import sparroworcinus_necrozma as necrozma
 from sparroworcinus_necrozma.library import hint
-from sparroworcinus_necrozma.library import status
+
+# isort: split
 
 
 class NecrozmaStatus(Exception):
@@ -206,11 +207,25 @@ class UnitError(InputError):
     default_code: int = 111
 
 
+class FileError(BaseError):
+    """An error occurred during a file operation."""
+
+    default_message: str = "An error occurred during a file operation."
+    default_code: int = 120
+
+
+class FileExistsError(BaseError):
+    """An error where a file already exists."""
+
+    default_message: str = "An error where a file already exists."
+    default_code: int = 120
+
+
 class QueryError(BaseError):
     """An error occurred during a query operation."""
 
     default_message: str = "An error occurred during a query operation."
-    default_code: int = 120
+    default_code: int = 130
 
 
 class DevelopmentError(BaseError):
