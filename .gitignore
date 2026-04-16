@@ -1,9 +1,13 @@
 
 # The actual large spectra files really should not be involved in version 
 # control.
-Raw/
-Observations/
-Archive/
+Raw/*
+Survey/*
+Archive/*
+# But, we make an exception for the documentation for those directories.
+!Raw/README.txt
+!Survey/README.txt
+!Archive/README.txt
 
 # We don't need to track our testing and debugging files.
 Debug/
